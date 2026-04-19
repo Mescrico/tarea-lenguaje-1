@@ -42,3 +42,5 @@ Voy a poner una lista de tareas
 
 - [x] Instalar vscode
 - [ ] Hacer la tarea
+
+No me funciona no se porque
