@@ -1,0 +1,8 @@
+site_name: Tarea mkdocs
+site_url: https://local.com
+nav:
+  - Página 1: index.md 
+  - Página 2: pagina2.md
+  - Página 3: pagina3.md
+theme:
+  name: dracula
